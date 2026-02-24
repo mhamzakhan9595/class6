@@ -1,0 +1,8 @@
+marks of ahmed
+maths: 85
+marks of sara
+maths: 92
+marks of ali
+maths: 80
+marks of hamza
+computer: 85
